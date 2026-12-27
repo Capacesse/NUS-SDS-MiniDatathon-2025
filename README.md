@@ -21,7 +21,7 @@ Project Structure
 			|-train.py
 
 Setup & Installation
-1.	Download the ForestTrees Google Drive Folder provided (https://drive.google.com/drive/folders/1EBwQOkn2vH0wYOQAL9X4N3UVsjmg9I8o?usp=sharing)
+1.	Download this repository (Code > Download ZIP), unpack it and rename the folder to ForestTrees
 2.	Upload to your own Google Drive under My Drive
 3.	Make sure the ForestTrees folder that is under My Drive has the exact same folder structure listed above
 
